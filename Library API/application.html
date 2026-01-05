@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Search</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Search for Books</h1>
+        </header>
+        <main>
+            <div class="search-container">
+                <input type="text" id="search-query" placeholder="Enter search query">
+                <input type="text" id="search-year" placeholder="Enter year (optional)">
+                <button id="search-button">Search</button>
+            </div>
+            <div id="loading" class="loading">Loading...</div>
+            <div id="results" class="grid-container"></div>
+            <nav class="pagination">
+                <button id="prev-page" disabled>Previous</button>
+                <span id="page-info">Page 1</span>
+                <button id="next-page">Next</button>
+            </nav>
+        </main>
+    </div>
+    <script src="application.js"></script>
+</body>
+</html>

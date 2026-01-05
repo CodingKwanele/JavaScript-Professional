@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kwanele Dladla : Chapter 12.5</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Kwanele Dladla : Chapter 12.5</h1>
+    </header>
+    <main>
+        <section aria-labelledby="description-heading">
+            <h2 id="description-heading" class="visually-hidden">Description</h2>
+            <p class="description">
+                This page demonstrates how to use try, throw, and catch in JavaScript to handle errors.
+                Enter a value in the input field and click the "Check Value" button to see if it is a valid number.
+                The result will indicate whether the input is an integer, a float, or not a number.
+            </p>
+        </section>
+        <section class="input-container">
+            <label for="inputValue" class="visually-hidden">Enter a numeric value</label>
+            <input type="text" id="inputValue" placeholder="Enter a value" aria-required="true" title="Enter a numeric value.">
+            <button id="checkValueBtn" aria-label="Check the entered value">Check Value</button>
+        </section>
+        <div id="spinner" class="spinner" role="status" aria-hidden="true"></div>
+        <div id="results" aria-live="polite"></div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

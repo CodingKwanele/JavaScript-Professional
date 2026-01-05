@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+  <title>Shopping List</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Shopping List</h1>
+    <nav>
+      <button id="notes-button">Read Notes</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="list-section">
+      <div class="input-group">
+        <input id="new-item" placeholder="New Item" maxlength="30" aria-label="New Item">
+        <button id="add-item">Add</button>
+      </div>
+      <div id="task-count">0 tasks remaining</div>
+      <ul id="output" aria-live="polite"></ul>
+    </section>
+
+    <section class="notes-section" id="notes-section">
+      <h2>Local Storage Notes</h2>
+      <p>Local storage allows web applications to store data locally within the user's browser. It provides a way to store key-value pairs that persist even after the browser is closed. This is different from cookies, which need to be sent with every HTTP request.</p>
+      <p>Key methods of the localStorage object include:</p>
+      <ul>
+        <li><strong>setItem(key, value)</strong>: Stores a value associated with a key.</li>
+        <li><strong>getItem(key)</strong>: Retrieves the value associated with a key.</li>
+        <li><strong>removeItem(key)</strong>: Removes the key-value pair associated with the key.</li>
+        <li><strong>clear()</strong>: Clears all key-value pairs from local storage.</li>
+        <li><strong>key(index)</strong>: Retrieves the key at the specified index.</li>
+      </ul>
+      <button id="download-notes">Download as PDF</button>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

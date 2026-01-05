@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monday Report - CNE SD Team</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="light-mode">
+    <header>
+        <nav class="nav-bar" aria-label="Primary Navigation">
+            <div class="logo">
+                <a href="/" aria-label="Home">CNE SD Team</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/" aria-label="Home">Home</a></li>
+                <li><a href="/daily-report" aria-label="Daily Report">Daily Report</a></li>
+                <li><a href="/monday-report" aria-label="Monday Report">Monday Report</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <input type="checkbox" id="theme-toggle-checkbox" aria-label="Toggle Theme">
+                <label for="theme-toggle-checkbox" class="theme-toggle-label">
+                    <span class="bulb">&#9788;</span>
+                </label>
+            </div>
+        </nav>
+    </header>
+    <main class="content">
+        <div class="container">
+            <div class="report-section">
+                <h1>Monday Report</h1>
+                <div class="search-container">
+                    <div class="search-wrapper">
+                        <input type="text" id="searchInput" placeholder="Search for data..." title="Type in a keyword" style="display:none;">
+                        <span class="search-icon">&#128269;</span>
+                    </div>
+                </div>
+                <div class="upload-section">
+                    <label for="mondayFileInput">Upload Monday Report:</label>
+                    <input type="file" id="mondayFileInput" accept=".csv,.xlsx">
+                    <button type="button" id="uploadMondayFile" class="btn">Upload</button>
+                </div>
+                <div id="loading" class="loading-indicator" style="display:none;">Loading...</div>
+                <div id="message" role="alert"></div>
+                <div id="table-container" class="table-container"></div>
+                <div id="pagination" class="pagination"></div>
+            </div>
+        </div>
+        <div class="button-container">
+            <button type="button" id="analyzeButton" class="btn analyze-btn">Analyze</button>
+            <button type="button" id="cleanDataButton" class="btn clean-data-btn">Clean Data</button>
+            <button type="button" id="dailyReportsButton" class="btn daily-reports-btn">Daily Reports</button>
+            <button type="button" id="downloadButton" class="btn download-btn">Download</button>
+
+            <!-- Add this inside the main content where the buttons are located -->
+<div class="rows-per-page">
+    <label for="rowsPerPageSelect">Rows per page:</label>
+    <select id="rowsPerPageSelect">
+        <option value="10">10</option>
+        <option value="20">20</option>
+        <option value="50">50</option>
+        <option value="100">100</option>
+    </select>
+</div>
+
+        </div>
+        
+        <div id="dashboard" class="dashboard" style="display:none;">
+            <h2>Dashboard</h2>
+            <p>This is where the dashboard will be displayed.</p>
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            &copy; 2024 CNE SD Team
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

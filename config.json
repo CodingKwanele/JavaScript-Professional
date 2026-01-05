@@ -1,0 +1,29 @@
+{
+  "allowed_usernames": [
+    "kunke", "lizzy", "lehlogonolo", "morongwa", "minene", "kwanele"
+  ],
+  "email_recipients": [
+    "kwanele.dladla@teska.co.za",
+    "netcool-team@teska.co.za"
+  ],
+  "smtp": {
+    "host": "smtp.office365.com",
+    "port": 587,
+    "username": "noreply@teska.co.za",
+    "password": "__ENV__SMTP_PASSWORD__"
+  },
+  "ref_patterns": {
+    "CRQ": "^CRQ0N\\d{10}$",
+    "WO": "^WO0N\\d{11}$"
+
+    
+  },
+  "ref_prompts": {
+    "CRQ": "Please provide the CRQ reference (format: CRQ1234567): ",
+    "WO": "Please provide the WO reference (format: WO12345678): "
+  },
+  "log_files": {
+    "info": "info.log",
+    "error": "error.log"
+   }
+}

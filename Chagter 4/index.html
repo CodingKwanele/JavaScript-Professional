@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Data Plotter</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Weather Data Plotter</h1>
+            <p class="subtitle">Your Personal Weather Wizard</p>
+        </header>
+        
+        <section class="description">
+            <h2>Experience Weather Wizardry!</h2>
+            <p>Are you tired of checking the weather forecast only to be left wondering if you'll need an umbrella or a parka?</p>
+            <p>Do you wish you had a crystal ball to predict the perfect day for a picnic or a hike? Look no further! The Weather Data Plotter is here to revolutionize the way you experience the weather.</p>
+        </section>
+
+        <section class="controls">
+            <div class="input-group">
+                <input type="text" id="cityInput" placeholder="Enter city name">
+                <button id="fetchDataButton">Fetch Weather Data</button>
+            </div>
+        </section>
+        
+        <div id="feedback" class="feedback"></div>
+        
+        <section class="chart-container">
+            <canvas id="weatherChart"></canvas>
+        </section>
+
+            <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <p>&copy; 2024 Mgabadeli. All rights reserved.</p>
+            </div>
+            <div class="footer-right">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+
+
+    <!-- Include libraries from CDN for ease of use -->
+    <script src="https://cdn.jsdelivr.net/npm/moment@2.29.4/moment.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.0.1/dist/chart.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-moment@1.0.0/dist/chartjs-adapter-moment.js"></script>
+
+    <script src="application.js"></script>
+</body>
+</html>

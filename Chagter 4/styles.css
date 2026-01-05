@@ -1,0 +1,169 @@
+/* Enhanced styles.css */
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    width: 100%;
+    max-width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    padding: 40px;
+    border-radius: 12px;
+    overflow: hidden;
+    opacity: 0;
+    animation: fadeIn 1s ease-out forwards;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #003049; /* Darker blue for better contrast */
+    margin-bottom: 0.5em;
+}
+
+header .subtitle {
+    font-size: 1.3em;
+    color: #555;
+    font-weight: 500;
+}
+
+.description {
+    background-color: #909f5f5d; /* Softer blue background for better readability */
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.input-group input[type="text"] {
+    width: 300px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: 2px solid #4900b6;
+    font-size: 1.1em;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+.input-group input[type="text"]:focus {
+    border-color: #8a0278;
+    box-shadow: 0 0 8px rgba(2, 62, 138, 0.5);
+}
+
+.input-group button {
+    padding: 12px 24px;
+    background-color: #5f8a02; /* Deeper blue for better contrast */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+/* Adding a scale animation on hover for buttons */
+.input-group button:hover,
+.input-group button:focus {
+    background-color: #00b689; /* Slightly lighter blue for hover/focus */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    transform: scale(1.05); /* Slight scaling effect */
+}
+
+.input-group button:active {
+    background-color: #005f73; /* Darkest blue for active state */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(0, 123, 255, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(0, 123, 255, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(0, 123, 255, 0);
+    }
+}
+
+.chart-container {
+    background-color: #ffffff;
+    height: 400px;
+    margin: 20px auto;
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+/* Footer Styles */
+
+.footer {
+    background-color: #003049; /* Dark blue background for contrast */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    width: 100%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+.footer-left {
+    flex: 1;
+    text-align: left;
+}
+
+.footer-right {
+    flex: 1;
+    text-align: right;
+}
+
+.footer-right a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    transition: color 0.3s;
+}
+
+.footer-right a:hover {
+    color: #ff9a9e; /* Match hover color with the gradient */
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-left, .footer-right {
+        text-align: center;
+        margin: 10px 0;
+    }
+}

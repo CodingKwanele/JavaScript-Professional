@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CNE SD Team Reports for academic purposes">
+    <meta property="og:title" content="Home - CNE SD Team">
+    <meta property="og:description" content="CNE SD Team Reports for academic purposes">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourwebsite.com">
+    <meta property="og:image" content="https://yourwebsite.com/static/logo.png">
+    <title>Home - CNE SD Team</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav class="nav-bar" aria-label="Primary Navigation">
+            <div class="logo">
+                <a href="/" aria-label="Home">CNE SD Team</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/" aria-label="Home">Home</a></li>
+                <li><a href="/daily-report" aria-label="Daily Report">Daily Report</a></li>
+                <li><a href="/monday-report" aria-label="Monday Report">Monday Report</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <input type="checkbox" id="theme-toggle-checkbox" aria-label="Toggle Theme">
+                <label for="theme-toggle-checkbox" class="theme-toggle-label">
+                    <span class="bulb">&#9788;</span>
+                </label>
+            </div>
+        </nav>
+    </header>
+    <main class="content">
+        <div class="container">
+            <h1>Welcome to the CNE SD Team Reports</h1>
+            <p>Select a report from the menu to get started. This is a special project that will be used for academic purposes also.</p>
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            &copy; 2024 CNE SD Team
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
